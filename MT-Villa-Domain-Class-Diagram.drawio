@@ -1,0 +1,100 @@
+<mxfile host="app.diagrams.net" agent="Codex">
+  <diagram id="mt-villa-domain" name="Domain Class Diagram">
+    <mxGraphModel dx="-99" dy="888" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="kl1mx2Ex67MhmEti6Xot-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e8f3eb;strokeColor=#1f5c3b;strokeWidth=2;fontColor=#123524;fontSize=13;align=center;verticalAlign=top;spacingTop=8;" value="&lt;b&gt;User&lt;/b&gt;&lt;hr&gt;&lt;div align=&quot;left&quot;&gt;+ userId: int&lt;br&gt;+ fullName: string&lt;br&gt;+ email: string&lt;br&gt;+ password: string&lt;br&gt;+ phoneNumber: string&lt;br&gt;+ DOB: date&lt;br&gt;+ createdAt: datetime&lt;/div&gt;&lt;hr&gt;&lt;div align=&quot;left&quot;&gt;+ viewProfile()&lt;br&gt;+ updateProfile()&lt;br&gt;+ changePassword()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="245" width="260" x="2185" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="kl1mx2Ex67MhmEti6Xot-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f0dc;strokeColor=#c99a21;strokeWidth=2;fontColor=#123524;fontSize=13;align=center;verticalAlign=top;spacingTop=8;" value="&lt;b&gt;Admin&lt;/b&gt;&lt;hr&gt;&lt;div align=&quot;left&quot;&gt;+ manageAccounts()&lt;br&gt;+ manageVillas()&lt;br&gt;+ reviewBooking()&lt;br&gt;+ scheduleHousekeeping()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="235" x="1790" y="437.5" as="geometry" />
+        </mxCell>
+        <mxCell id="kl1mx2Ex67MhmEti6Xot-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f0dc;strokeColor=#c99a21;strokeWidth=2;fontColor=#123524;fontSize=13;align=center;verticalAlign=top;spacingTop=8;" value="&lt;b&gt;Customer&lt;/b&gt;&lt;hr&gt;&lt;div align=&quot;left&quot;&gt;+ viewVillas()&lt;br&gt;+ createBooking()&lt;br&gt;+ cancelBooking()&lt;br&gt;+ createServiceRequest()&lt;br&gt;+ viewStatuses()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="250" x="2190" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="kl1mx2Ex67MhmEti6Xot-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f0dc;strokeColor=#c99a21;strokeWidth=2;fontColor=#123524;fontSize=13;align=center;verticalAlign=top;spacingTop=8;" value="&lt;b&gt;Housekeeper&lt;/b&gt;&lt;hr&gt;&lt;div align=&quot;left&quot;&gt;+ viewAssignedTasks()&lt;br&gt;+ updateTaskStatus()&lt;br&gt;+ viewTaskHistory()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="250" x="2642.5" y="442.5" as="geometry" />
+        </mxCell>
+        <mxCell id="kl1mx2Ex67MhmEti6Xot-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eef5eb;strokeColor=#4f7d5c;strokeWidth=2;fontColor=#123524;fontSize=13;align=center;verticalAlign=top;spacingTop=8;" value="&lt;b&gt;Notification&lt;/b&gt;&lt;hr&gt;&lt;div align=&quot;left&quot;&gt;+ notificationId: int&lt;br&gt;+ title: string&lt;br&gt;+ message: string&lt;br&gt;+ type: string&lt;br&gt;+ isRead: boolean&lt;br&gt;+ createdAt: datetime&lt;/div&gt;&lt;hr&gt;&lt;div align=&quot;left&quot;&gt;+ markAsRead()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="205" width="260" x="2185" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="kl1mx2Ex67MhmEti6Xot-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e8f3eb;strokeColor=#1f5c3b;strokeWidth=2;fontColor=#123524;fontSize=13;align=center;verticalAlign=top;spacingTop=8;" value="&lt;b&gt;Villa&lt;/b&gt;&lt;hr&gt;&lt;div align=&quot;left&quot;&gt;+ villaId: int&lt;br&gt;+ villaName: string&lt;br&gt;+ location: string&lt;br&gt;+ pricePerNight: decimal&lt;br&gt;+ capacity: int&lt;br&gt;+ status: string&lt;/div&gt;&lt;hr&gt;&lt;div align=&quot;left&quot;&gt;+ checkAvailability()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="220" width="265" x="1750" y="1045" as="geometry" />
+        </mxCell>
+        <mxCell id="kl1mx2Ex67MhmEti6Xot-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e8f3eb;strokeColor=#1f5c3b;strokeWidth=2;fontColor=#123524;fontSize=13;align=center;verticalAlign=top;spacingTop=8;" value="&lt;b&gt;Booking&lt;/b&gt;&lt;hr&gt;&lt;div align=&quot;left&quot;&gt;+ bookingId: int&lt;br&gt;+ checkIn: date&lt;br&gt;+ checkOut: date&lt;br&gt;+ totalPrice: decimal&lt;br&gt;+ status: string&lt;br&gt;+ adminNote: string&lt;/div&gt;&lt;hr&gt;&lt;div align=&quot;left&quot;&gt;+ cancel()&lt;br&gt;+ confirm()&lt;br&gt;+ reject()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="230" width="270" x="2180" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="kl1mx2Ex67MhmEti6Xot-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e8f3eb;strokeColor=#1f5c3b;strokeWidth=2;fontColor=#123524;fontSize=13;align=center;verticalAlign=top;spacingTop=8;" value="&lt;b&gt;ServiceRequest&lt;/b&gt;&lt;hr&gt;&lt;div align=&quot;left&quot;&gt;+ requestId: int&lt;br&gt;+ requestType: string&lt;br&gt;+ description: string&lt;br&gt;+ status: string&lt;br&gt;+ createdAt: datetime&lt;/div&gt;&lt;hr&gt;&lt;div align=&quot;left&quot;&gt;+ submit()&lt;br&gt;+ updateStatus()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="205" width="270" x="2632.5" y="1052.5" as="geometry" />
+        </mxCell>
+        <mxCell id="kl1mx2Ex67MhmEti6Xot-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e8f3eb;strokeColor=#1f5c3b;strokeWidth=2;fontColor=#123524;fontSize=13;align=center;verticalAlign=top;spacingTop=8;" value="&lt;b&gt;HousekeepingTask&lt;/b&gt;&lt;hr&gt;&lt;div align=&quot;left&quot;&gt;+ taskId: int&lt;br&gt;+ taskTitle: string&lt;br&gt;+ taskDescription: string&lt;br&gt;+ scheduledDate: date&lt;br&gt;+ status: string&lt;br&gt;+ updatedAt: datetime&lt;/div&gt;&lt;hr&gt;&lt;div align=&quot;left&quot;&gt;+ assignHousekeeper()&lt;br&gt;+ updateStatus()&lt;br&gt;+ complete()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="235" width="295" x="2620" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="kl1mx2Ex67MhmEti6Xot-32" edge="1" parent="1" source="kl1mx2Ex67MhmEti6Xot-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;strokeColor=#4f7d5c;strokeWidth=2;" target="kl1mx2Ex67MhmEti6Xot-23" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kl1mx2Ex67MhmEti6Xot-33" edge="1" parent="1" source="kl1mx2Ex67MhmEti6Xot-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;strokeColor=#4f7d5c;strokeWidth=2;" target="kl1mx2Ex67MhmEti6Xot-23" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kl1mx2Ex67MhmEti6Xot-34" edge="1" parent="1" source="kl1mx2Ex67MhmEti6Xot-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;strokeColor=#4f7d5c;strokeWidth=2;" target="kl1mx2Ex67MhmEti6Xot-23" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kl1mx2Ex67MhmEti6Xot-35" edge="1" parent="1" source="kl1mx2Ex67MhmEti6Xot-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERone;endArrow=ERmany;startFill=0;endFill=0;strokeColor=#4f7d5c;strokeWidth=2;fontSize=11;fontColor=#4f7d5c;" target="kl1mx2Ex67MhmEti6Xot-27" value="receives">
+          <mxGeometry relative="1" x="0.0667" y="-35" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kl1mx2Ex67MhmEti6Xot-36" edge="1" parent="1" source="kl1mx2Ex67MhmEti6Xot-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERone;endArrow=ERmany;startFill=0;endFill=0;strokeColor=#1f5c3b;strokeWidth=2;fontSize=11;fontColor=#123524;" target="kl1mx2Ex67MhmEti6Xot-29" value="creates">
+          <mxGeometry relative="1" x="-0.0667" y="35" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kl1mx2Ex67MhmEti6Xot-37" edge="1" parent="1" source="kl1mx2Ex67MhmEti6Xot-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERone;endArrow=ERmany;startFill=0;endFill=0;strokeColor=#1f5c3b;strokeWidth=2;fontSize=11;fontColor=#123524;" target="kl1mx2Ex67MhmEti6Xot-29" value="refers">
+          <mxGeometry relative="1" x="-0.0909" y="15" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kl1mx2Ex67MhmEti6Xot-38" edge="1" parent="1" source="kl1mx2Ex67MhmEti6Xot-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERone;endArrow=ERmany;startFill=0;endFill=0;strokeColor=#1f5c3b;strokeWidth=2;fontSize=11;fontColor=#123524;" target="kl1mx2Ex67MhmEti6Xot-30" value="requests">
+          <mxGeometry relative="1" x="-0.0137" y="25" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kl1mx2Ex67MhmEti6Xot-39" edge="1" parent="1" source="kl1mx2Ex67MhmEti6Xot-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERone;endArrow=ERone;startFill=0;endFill=0;strokeColor=#1f5c3b;strokeWidth=2;fontSize=11;fontColor=#123524;" target="kl1mx2Ex67MhmEti6Xot-31" value="assigns">
+          <mxGeometry relative="1" x="-0.1282" y="28" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kl1mx2Ex67MhmEti6Xot-40" edge="1" parent="1" source="kl1mx2Ex67MhmEti6Xot-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERone;endArrow=ERmany;startFill=0;endFill=0;strokeColor=#1f5c3b;strokeWidth=2;fontSize=11;fontColor=#123524;" target="kl1mx2Ex67MhmEti6Xot-31" value="completes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kl1mx2Ex67MhmEti6Xot-42" edge="1" parent="1" source="kl1mx2Ex67MhmEti6Xot-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERone;endArrow=ERmany;startFill=0;endFill=0;strokeColor=#1f5c3b;strokeWidth=2;fontSize=11;fontColor=#123524;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kl1mx2Ex67MhmEti6Xot-28" value="creates">
+          <mxGeometry relative="1" x="0.0164" y="28" as="geometry">
+            <mxPoint x="-1" as="offset" />
+            <Array as="points">
+              <mxPoint x="1882.54" y="587.54" />
+            </Array>
+            <mxPoint x="1890" y="610" as="sourcePoint" />
+            <mxPoint x="1890" y="990" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kl1mx2Ex67MhmEti6Xot-43" edge="1" parent="1" source="kl1mx2Ex67MhmEti6Xot-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;strokeColor=#4f7d5c;strokeWidth=2;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;innerLoopWaypoints=1;" target="kl1mx2Ex67MhmEti6Xot-24" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1882.53" y="369.95" />
+              <mxPoint x="1745.05" y="369.95" />
+              <mxPoint x="1745.05" y="512.47" />
+            </Array>
+            <mxPoint x="2070" y="560" as="sourcePoint" />
+            <mxPoint x="2255" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kl1mx2Ex67MhmEti6Xot-44" connectable="0" parent="kl1mx2Ex67MhmEti6Xot-43" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="manage" vertex="1">
+          <mxGeometry relative="1" x="-0.2531" y="-1" as="geometry">
+            <mxPoint y="-19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
